@@ -1,0 +1,64 @@
+body {
+  background: #1d1d1d;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.game-container {
+  width: 80%;
+  max-width: 800px;
+  padding: 30px;
+  margin: auto;
+  background: #89d8e8;
+  text-align: center;
+  border-radius: 10px;
+  margin-top: 40px;
+}
+
+h1 {
+  color: white;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.timer {
+  font-size: 28px;
+  margin: 15px 0;
+  color: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  user-select: none;
+}
+
+/* When card is flipped */
+.card.flipped {
+  background: #fff;
+}
+
+/* Hide the emoji when not flipped */
+.card:not(.flipped) span {
+  display: none;
+}
+
+.card.matched {
+  background: #66bb6a;
+  cursor: default;
+}
