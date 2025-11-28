@@ -1,0 +1,34 @@
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.campo_juego {
+  position: relative;
+  width: 900px;
+  height: 600px;
+  background: #222;
+  border: 3px solid #fff;
+  overflow: hidden;
+}
+#bola {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: #f22;
+  border-radius: 50%;
+  left: 450px;
+  top: 550px;
+}
+#barra {
+  position: absolute;
+  width: 120px;
+  height: 20px;
+  background: #4af;
+  bottom: 10px;
+  left: 400px;
+  border-radius: 6px;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Explorador del BOM</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Explorador del BOM</h1>
+
+    <div class="card">
+      <h2>Información del navegador</h2>
+      <p><b>Navegador:</b> <span id="navegador"></span></p>
+      <p><b>Idioma:</b> <span id="idioma"></span></p>
+      <p><b>Plataforma:</b> <span id="plataforma"></span></p>
+      <p><b>Resolución:</b> <span id="resolucion"></span></p>
+    </div>
+
+    <div class="card">
+      <h2>Navegación</h2>
+      <p><b>URL actual:</b> <span id="url"></span></p>
+    </div>
+
+    <div class="card">
+      <h2>Redirección</h2>
+      <button id="btnRedirect">Ir a MDN Web Docs</button>
+    </div>
+
+    <div class="card">
+      <h2>Información de la pantalla</h2>
+      <p><b>Resolución total:</b> <span id="resTotal"></span></p>
+      <p><b>Área disponible:</b> <span id="resDisponible"></span></p>
+      <p><b>Orientación:</b> <span id="orientacion"></span></p>
+      <p><b>Profundidad de color:</b> <span id="colorDepth"></span></p>
+      <p><b>Profundidad de píxel:</b> <span id="pixelDepth"></span></p>
+    </div>
+
+    <!-- Enlace al JS externo -->
+    <script src="index.js"></script>
+  </body>
+</html>

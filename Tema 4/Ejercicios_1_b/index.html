@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicios de Eventos en JavaScript</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <!-- 1. Caza del color -->
+    <div class="juego" id="cazaColor">
+      <h3>Caza del color</h3>
+      <p id="instruccionColor"></p>
+      <div class="colores">
+        <div class="color rojo"></div>
+        <div class="color azul"></div>
+        <div class="color amarillo"></div>
+        <div class="color verde"></div>
+      </div>
+      <p id="resultadoColor"></p>
+    </div>
+
+    <!-- 2. El botón cambiante -->
+    <div class="juego">
+      <h3>El botón cambiante</h3>
+      <button id="botonCambiante">¡Pasa el ratón!</button>
+    </div>
+
+    <!-- 3. Sigue la instrucción -->
+    <div class="juego">
+      <h3>Sigue la instrucción</h3>
+      <p></p>
+      <p id="resultadoTecla"></p>
+    </div>
+
+    <!-- 4. Juego de reflejos -->
+    <div class="juego">
+      <h3>Juego de reflejos</h3>
+      <div id="reflejo"></div>
+      <p id="mensajeReflejo"></p>
+    </div>
+
+    <!-- 5. Atrapa el número correcto -->
+    <div class="juego">
+      <h3>Atrapa el número correcto</h3>
+      <p id="instruccionNumero"></p>
+      <div id="numeros"></div>
+      <p id="resultadoNumero"></p>
+    </div>
+
+    <!-- 6. Simón dice -->
+    <div class="juego">
+      <h3>Simón dice (versión simple)</h3>
+      <div class="colores" id="simonColores">
+        <div class="color rojo"></div>
+        <div class="color azul"></div>
+        <div class="color amarillo"></div>
+        <div class="color verde"></div>
+      </div>
+      <p id="mensajeSimon"></p>
+    </div>
+
+    <!-- 7. Carrera de botones -->
+    <div class="juego">
+      <h3>Carrera de botones</h3>
+      <button id="botonCorrer">Correr</button>
+      <div id="barra"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

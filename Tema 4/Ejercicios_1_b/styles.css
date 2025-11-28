@@ -1,0 +1,66 @@
+body {
+  font-family: sans-serif;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px;
+  text-align: center;
+}
+.juego {
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+}
+.colores {
+  display: grid;
+  grid-template-columns: repeat(2, 50px);
+  gap: 10px;
+  justify-content: center;
+  margin: 10px auto;
+}
+.color {
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+}
+.rojo {
+  background: red;
+}
+.azul {
+  background: blue;
+}
+.amarillo {
+  background: gold;
+}
+.verde {
+  background: green;
+}
+#botonCambiante {
+  background-color: #3498db;
+  color: white;
+  padding: 15px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#reflejo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: gray;
+  margin: 10px auto;
+  cursor: pointer;
+}
+#barra {
+  height: 20px;
+  width: 0%;
+  background: limegreen;
+  border-radius: 5px;
+  transition: width 0.2s;
+}
+button {
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
